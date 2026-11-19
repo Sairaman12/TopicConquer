@@ -1,0 +1,18 @@
+# Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+**/.dart_tool/
+**/build/
+
+# Duplicate nested project
+/topic_conquer/
+
+# Secrets
+.env
+.env.*
+!.env.example
+android/key.properties
+*.jks
+*.keystore
